@@ -1,3 +1,8 @@
+/*
+This file handles file operations.
+it saves car info to a file and loads it whenthe program starts
+*/
+ 
 #include <stdio.h>
 #include <stdlib.h>
 #include "file.h"

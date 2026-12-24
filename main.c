@@ -1,4 +1,8 @@
-
+/*
+ Main file of the Car store listing project.
+ It controls the program menu and calls the required functions.
+ it also handles command line argumensts and file operations.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

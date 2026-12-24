@@ -1,4 +1,6 @@
-
+/*
+The file contains functions for entering and displaying car info 
+*/
 #include <stdio.h>
 #include "car.h"
 

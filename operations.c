@@ -1,3 +1,8 @@
+/*
+This file contains the main car operations
+users can add, search, filter, edit, delete and sort cars.
+it also includes the function for counting cars.
+*/
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
