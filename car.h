@@ -1,10 +1,6 @@
+
 #ifndef CAR_H
 #define CAR_H
-
-typedef struct {
-    char city[30];
-    char country[30];
-} Location;
 
 typedef enum {
     PETROL,
@@ -18,6 +14,16 @@ typedef enum {
     AUTOMATIC
 } Transmission;
 
+typedef enum {
+    NEW,
+    USED
+} CarCondition;
+
+typedef struct {
+    double capacity;
+    int horsepower;
+} Engine;
+
 typedef struct {
     int id;
     char brand[30];
@@ -25,10 +31,13 @@ typedef struct {
     int year;
     double price;
     int mileage;
-    char color[20];
     FuelType fuel;
     Transmission transmission;
-    Location location;
+    CarCondition condition;
+    Engine engine;
 } Car;
+
+void displayCar(const Car *car);
+void inputCar(Car *car);
 
 #endif
